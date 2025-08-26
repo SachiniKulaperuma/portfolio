@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>sachinie</title>
+  <link rel ="stylesheet" href="style.css">
+</head>
+
+
+<body>
+<div id="header">
+   <div class="container">
+       <nav>
+            <img src="images/img1.png" class="logo">
+            <ul>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+       </nav>
+       <div class="header-text"><br>
+        <p>undergraduate</p>
+        <h1>Hi, I'm<span> Sachini </span><br> kulaperuma</h1>
+       </div>
+   </div>
+</div>
+
+<!----ABOUT---->
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1"> <br><br>
+                <img src="images/img3.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">ABOUT ME </h1> <br>
+                <p>Hello! I’m Sachini Kulaperuma, an undergraduate in Information and Communication Technology 
+                    with a passion for technology, creativity, and problem-solving. <br><br>
+                     My interests span across software development, web design, and innovative digital solutions.
+                    I enjoy exploring new tools and techniques, continuously improving my skills, 
+                    and applying them to real-world projects. Beyond academics, I value creativity, teamwork,
+                    and open-minded learning, which help me grow both personally and professionally.
+                    My goal is to build a meaningful career in the ICT field while making a positive impact
+                    through technology.</p>
+
+                <div class="tab-titles">
+                   <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                   <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                   <p class="tab-links" onclick="opentab('education')">Education</p>
+
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Programming Languages</span><br>Java,Python,C++</li>
+                        <li><span>Database Management</span><br>
+                            SQL,Oracle</li>
+                        <li><span>Networking</span><br>TCP/IP, Network Security</li>
+                        <li><span>Web development</span><br>HTML,CSS,PHP </li>
+                        <li><span>UI/UX Design</span><br>Human-Computer Interaction (HCI), Wireframing, Prototyping, Responsive Design </li>
+                        <li><span>Version Control</span><br>Git,GitHub</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2022 – Present</span><br>Undergraduate ICT Student </li>
+                        <li><span>2019-2021</span><br>Freelance / Self-Learning Projects </li>
+                        
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2024 – Present</span><br>Bachelor of Information Communication Technology (ongoing)</li>
+                        <li><span>2023</span><br>External Degree in Information and Communication Technology (Ongoing) </li>
+                        <li><span>2022</span><br>Rathnavali Balika Vidyalaya Advanced Level Examination – Completed</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!----Project---->
+
+
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">MY PROJECT</h1>
+        <div class="services-list">
+            <div>
+                <h2>Timetable Scheduling Assistant Tool University Project – 2024</h2><br>
+                <P>Developed a web-based tool to automate lecture scheduling. <br>
+                   Implemented using HTML, CSS, JavaScript, and MySQL. <br>
+                    
+                    Focused on efficient scheduling, conflict resolution, and user-friendly interface. <br>
+                    
+                    Learned team collaboration, planning, and project management skills.</P> </P>
+                <a href="#">Learn more</a>
+            </div>
+             <div>
+                <h2>Personal Portfolio Website
+                    Self-Learning Project – 2025</h2> <br>
+                <P>Designed and built my own portfolio website to showcase skills, projects, and experience. <br>
+
+                    Technologies: HTML, CSS, JavaScript. <br>
+                    Applied UI/UX principles and responsive design for all devices. </P>
+                <a href="#">Learn more</a>
+            </div>
+             <div>
+                <h2>Furniture Shop Website
+                    University / Personal Project – 2025</h2> <br>
+                <P>Developed a modern e-commerce website for a furniture store. <br>
+
+                    Implemented features like product listings, shopping cart, checkout system, and responsive design. <br>
+                    
+                    Technologies: HTML, CSS, JavaScript, Bootstrap. <br>
+                    
+                    Focused on user-friendly interface, product categorization, and smooth navigation.</P>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!----contact----->
+
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">CONTACT</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>sachinikulaperuma25@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> 0717822125 </p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="" class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required><br>
+                    <textarea name="Message" rows="6" placeholder="Your Message" ></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+
+    </div>
+</div>
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname) {
+        for (tablink of tablinks) {
+            tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+
+</body>
+</html>
